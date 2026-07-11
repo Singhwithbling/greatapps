@@ -43,7 +43,9 @@
   .nav-in{ display:flex; align-items:center; justify-content:space-between; height:64px; }
   .brand{ display:flex; align-items:center; gap:11px; font-weight:700; font-size:18px; letter-spacing:-.02em; }
   .brand img{ width:32px; height:32px; border-radius:9px; box-shadow:0 4px 12px rgba(91,141,239,.35); }
-  .nav-links{ display:flex; gap:26px; color:var(--muted); font-weight:500; font-size:15px; }
+  .nav-cluster{ display:flex; align-items:center; gap:24px; }
+  .home-link{ color:var(--accent); font-weight:700; font-size:14px; }
+  .nav-links{ display:flex; gap:20px; color:var(--muted); font-weight:500; font-size:15px; }
   .nav-links a:hover{ color:var(--text); }
 
   /* Hero */
@@ -131,8 +133,8 @@
 </head>
 <body>
 <nav><div class="wrap nav-in">
-  <a class="brand" href="#top"><img src="pills-icon.png" alt="Pillsapp app icon"> Pillsapp</a>
-  <div class="nav-links"><a href="#features">Features</a><a href="#how">How it works</a><a href="#privacy">Privacy</a></div>
+  <div class="nav-cluster"><a class="home-link" href="../">← GreatApps</a><a class="brand" href="#top"><img src="pills-icon.png" alt="Pillsapp app icon"> Pillsapp</a></div>
+  <div class="nav-links"><a href="../">Home</a><a href="../docksy.html">Docksy</a><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="../support.html">Support</a></div>
 </div></nav>
 
 <header id="top"><div class="wrap hero">

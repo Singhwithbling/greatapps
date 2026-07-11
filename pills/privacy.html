@@ -21,7 +21,9 @@
   a{ color:var(--accent); text-decoration:none; } a:hover{ text-decoration:underline; }
   .wrap{ max-width:760px; margin:0 auto; padding:0 22px; }
   nav{ border-bottom:1px solid var(--card-border); background:color-mix(in srgb,var(--bg) 80%, transparent); backdrop-filter:blur(12px); }
-  .nav-in{ display:flex; align-items:center; gap:11px; height:62px; font-weight:700; font-size:18px; }
+  .nav-in{ display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:62px; font-weight:700; font-size:18px; }
+  .nav-brand{ display:flex; align-items:center; gap:11px; color:var(--text); }
+  .site-links{ display:flex; gap:16px; align-items:center; font-size:14px; font-weight:600; }
   .nav-in img{ width:30px; height:30px; border-radius:8px; }
   .card{ background:var(--card); border:1px solid var(--card-border); border-radius:22px; box-shadow:var(--shadow);
     padding:38px clamp(22px,5vw,44px); margin:34px 0 50px; }
@@ -34,10 +36,11 @@
     color:var(--accent); font-weight:600; font-size:14px; padding:8px 14px; border-radius:999px; margin-bottom:8px; }
   footer{ color:var(--muted); font-size:14px; padding:0 0 50px; text-align:center; }
   .back{ display:inline-block; margin-top:20px; font-weight:600; }
+  @media(max-width:700px){ .site-links a:not(:first-child){ display:none; }.nav-in{ min-height:58px; }.card{ margin-top:22px; } }
 </style>
 </head>
 <body>
-<nav><div class="wrap nav-in"><img src="pills-icon.png" alt="Pillsapp"> Pillsapp</div></nav>
+<nav><div class="wrap nav-in"><a class="nav-brand" href="index.html"><img src="pills-icon.png" alt="Pillsapp"> Pillsapp</a><div class="site-links"><a href="../">← GreatApps</a><a href="index.html">Pillsapp</a><a href="../docksy.html">Docksy</a><a href="../support.html">Support</a></div></div></nav>
 <div class="wrap">
   <div class="card">
     <span class="pill">🔒 Privacy Policy</span>
@@ -80,7 +83,7 @@
     <h2>Contact</h2>
     <p>Questions about your privacy? Email <a href="mailto:sikhvotes.org@gmail.com">sikhvotes.org@gmail.com</a>.</p>
 
-    <a class="back" href="index.html">← Back to Pillsapp</a>
+    <a class="back" href="index.html">← Back to Pillsapp</a> &nbsp; · &nbsp; <a class="back" href="../">GreatApps home</a>
   </div>
 </div>
 <footer>© 2026 Pillsapp · A gentle medication reminder</footer>
