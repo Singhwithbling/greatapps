@@ -3,144 +3,120 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GreatApps — handcrafted apps for your Mac and PC</title>
-<meta name="description" content="A small studio of free, private, no-account apps for your Mac and PC. Download Docksy and turn a spare phone into a control deck.">
+<title>GreatApps — thoughtful software, beautifully made</title>
+<meta name="description" content="GreatApps makes private, polished software for iPhone, iPad, Mac, Windows, and Android. Meet Pillsapp and Docksy.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-
+<body class="home-new">
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="index.html"><span class="mk">◆</span> Great<b>Apps</b></a>
+    <a class="brand" href="index.html" aria-label="GreatApps home"><span class="mk">◆</span> Great<b>Apps</b></a>
     <div class="spacer"></div>
-    <nav class="nav">
+    <nav class="nav" aria-label="Main navigation">
       <a href="#apps">Apps</a>
-      <a href="docksy.html">Docksy</a>
-      <a href="pills/">Pillsapp</a>
+      <a href="#principles">Principles</a>
       <a href="support.html">Support</a>
     </nav>
   </div>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow"><span class="dot"></span> Free apps, made with care</span>
-      <h1 class="big">Handcrafted apps<br>for your <span class="grad">Mac and PC</span>.</h1>
-      <p class="lead">No accounts. No cloud. No catch. Just download and go.</p>
-      <div class="cta">
-        <a class="btn btn-primary" href="#apps">Browse the apps</a>
-        <a class="btn btn-glass" href="docksy.html">Meet Docksy</a>
+<main>
+  <section class="studio-hero">
+    <div class="hero-orb orb-a" aria-hidden="true"></div>
+    <div class="hero-orb orb-b" aria-hidden="true"></div>
+    <div class="wrap studio-grid">
+      <div class="studio-copy reveal">
+        <span class="eyebrow"><span class="dot"></span> Independent software studio</span>
+        <h1 class="studio-title">Useful apps.<br><span>Unreasonably polished.</span></h1>
+        <p class="studio-lead">We make calm, private software that feels at home on your devices—without ads, clutter, or dark patterns.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#apps">Explore the collection</a>
+          <a class="btn btn-glass" href="pills/">Meet Pillsapp</a>
+        </div>
+        <div class="studio-trust" aria-label="Studio principles">
+          <span>Privacy first</span><i></i><span>No advertising</span><i></i><span>Made with care</span>
+        </div>
       </div>
-      <div class="trust">
-        <span><span class="ck">✓</span> Always free</span>
-        <span><span class="ck">✓</span> No sign up</span>
-        <span><span class="ck">✓</span> Open source</span>
+      <div class="product-stage reveal delay-1" aria-label="Featured GreatApps products">
+        <a class="stage-card stage-pills glass" href="pills/">
+          <span class="stage-label">Medication companion</span>
+          <img src="pills/pills-icon.png" alt="Pillsapp icon">
+          <strong>Pillsapp</strong>
+          <small>Never miss what matters.</small>
+        </a>
+        <a class="stage-card stage-docksy glass" href="docksy.html">
+          <span class="stage-label">Control deck</span>
+          <img src="assets/docksy-icon.png" alt="Docksy icon">
+          <strong>Docksy</strong>
+          <small>Your desk, at your fingertips.</small>
+        </a>
+        <div class="stage-chip glass">2 apps · 1 small studio</div>
       </div>
     </div>
-    <div class="heroart">
-      <div class="heroglow"></div>
-      <div class="floaticon glass"><img src="assets/docksy-icon.png" alt="Docksy"></div>
-      <div class="deckcard glass">
-        <div class="k gold">⌘</div><div class="k">📋</div><div class="k blue">🌐</div>
-        <div class="k violet">📸</div><div class="k">▶️</div><div class="k teal">🔊</div>
-        <div class="k">📁</div><div class="k gold">✎</div><div class="k">🗂️</div>
+  </section>
+
+  <section class="sec collection" id="apps">
+    <div class="wrap">
+      <div class="section-intro reveal">
+        <div class="kicker">The collection</div>
+        <h2>Small apps. Big attention to detail.</h2>
+        <p class="deck">Each app solves one real problem, respects your time, and sweats the details you notice every day.</p>
+      </div>
+
+      <div class="showcase-card pills-showcase glass reveal">
+        <div class="showcase-copy">
+          <div class="app-id"><img src="pills/pills-icon.png" alt=""><span><b>Pillsapp</b><small>Medication Reminder</small></span></div>
+          <h3>Gentle reminders.<br>Serious peace of mind.</h3>
+          <p>Flexible schedules, dose history, optional proof, family sharing, and reminder escalation—organized in one calm place.</p>
+          <div class="chips"><span class="chip gold">Free</span><span class="chip">iPhone &amp; iPad</span><span class="chip">Private by design</span></div>
+          <a class="btn btn-primary" href="pills/">Explore Pillsapp →</a>
+        </div>
+        <div class="phone-fan" aria-label="Pillsapp screenshots">
+          <img src="assets/pills/02-schedules-1320x2868.png" alt="Pillsapp schedules" loading="lazy">
+          <img src="assets/pills/01-never-miss-1320x2868.png" alt="Pillsapp reminder" loading="lazy">
+          <img src="assets/pills/03-history-1320x2868.png" alt="Pillsapp history" loading="lazy">
+        </div>
+      </div>
+
+      <div class="showcase-card docksy-showcase glass reveal">
+        <div class="showcase-copy">
+          <div class="app-id"><img src="assets/docksy-icon.png" alt=""><span><b>Docksy</b><small>Desktop Control Deck</small></span></div>
+          <h3>Turn the screen you have<br>into the controls you need.</h3>
+          <p>Transform a spare phone or tablet into a tactile glass-key control surface for your Mac or PC.</p>
+          <div class="chips"><span class="chip gold">Free</span><span class="chip">Open source</span><span class="chip">Local network</span></div>
+          <a class="btn btn-glass" href="docksy.html">Explore Docksy →</a>
+        </div>
+        <div class="deck-mini" aria-hidden="true">
+          <div>⌘</div><div>📋</div><div class="blue">🌐</div><div>📸</div><div class="gold">▶</div><div>🔊</div><div>📁</div><div>✎</div><div>🗂</div>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- APPS -->
-<section class="sec" id="apps">
-  <div class="wrap">
-    <div class="kicker">The collection</div>
-    <h2>Our apps</h2>
-    <p class="deck">Small, fast, and built to respect you. Download straight to your machine and own it forever.</p>
-
-    <div class="apps">
-      <!-- Docksy -->
-      <article class="appcard glass">
-        <div class="top">
-          <img class="ic" src="assets/docksy-icon.png" alt="Docksy icon">
-          <div>
-            <h3>Docksy</h3>
-            <div class="tg">Turn a spare phone into a control deck for your Mac.</div>
-          </div>
-        </div>
-        <div class="chips">
-          <span class="chip gold">Free</span>
-          <span class="chip">No account</span>
-          <span class="chip">Open source</span>
-          <span class="chip">Local only</span>
-        </div>
-        <div class="dls">
-          <a class="btn btn-primary col" href="downloads/Docksy-Mac.dmg">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.365 1.43c0 1.14-.49 2.27-1.18 3.08-.74.9-1.99 1.57-2.98 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.2-2.98.81-.94 2.15-1.64 3.25-1.68.03.13.05.28.05.43zM20.93 17.14c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.51 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8C3.97 18.38 2.93 15.57 2.93 12.92c0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.67.95 3.6.95.86 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></svg>
-            <span class="txt"><span class="lg">Download for Mac</span><span class="sub">macOS 13+ · Apple Silicon &amp; Intel</span></span>
-          </a>
-          <a class="btn btn-glass col" href="downloads/Docksy-Android.apk">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.4.4 0 0 0-.7-.4l-1.87 3.23a11.4 11.4 0 0 0-8.74 0L6.27 5.9a.4.4 0 1 0-.7.4L7.4 9.48A10.8 10.8 0 0 0 2 18h20a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
-            <span class="txt"><span class="lg">Download for Android</span><span class="sub">APK · Android 8+</span></span>
-          </a>
-          <span class="btn btn-glass col soon">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.05 10.4 4v7.4H3V5.05zM10.4 12.6V20L3 18.95V12.6h7.4zM11.55 3.85 21 2.5v8.9h-9.45V3.85zM21 12.6v8.9l-9.45-1.35V12.6H21z"/></svg>
-            <span class="txt"><span class="lg">Windows</span><span class="sub">Coming soon</span></span>
-          </span>
-        </div>
-        <a class="btn btn-glass" href="docksy.html" style="align-self:flex-start;padding:11px 18px;font-size:15px">Learn more →</a>
-      </article>
-
-      <!-- Pillsapp -->
-      <article class="appcard glass">
-        <div class="top">
-          <img class="ic" src="pills/pills-icon.png" alt="Pillsapp icon">
-          <div>
-            <h3>Pillsapp</h3>
-            <div class="tg">Gentle medication reminders that help you stay on schedule.</div>
-          </div>
-        </div>
-        <div class="chips">
-          <span class="chip gold">Free</span>
-          <span class="chip">iPhone &amp; iPad</span>
-          <span class="chip">Private</span>
-          <span class="chip">Family sharing</span>
-        </div>
-        <p>Flexible schedules, dose history, optional proof, family sharing, and reminder escalation—designed around everyday medication routines.</p>
-        <a class="btn btn-primary" href="pills/" style="align-self:flex-start">Meet Pillsapp →</a>
-      </article>
+  <section class="sec principles" id="principles">
+    <div class="wrap">
+      <div class="section-intro reveal"><div class="kicker">Our principles</div><h2>Software should feel like it belongs to you.</h2></div>
+      <div class="principle-grid">
+        <article class="principle glass reveal"><span>01</span><h3>Private by default</h3><p>No advertising profiles or cross-app tracking. We collect only what a feature genuinely needs.</p></article>
+        <article class="principle glass reveal delay-1"><span>02</span><h3>Clear by design</h3><p>Thoughtful hierarchy, familiar controls, and details that help instead of distract.</p></article>
+        <article class="principle glass reveal delay-2"><span>03</span><h3>Built to last</h3><p>Focused products, honest pricing, and a commitment to improving the things we ship.</p></article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- WHY -->
-<section class="sec">
-  <div class="wrap">
-    <div class="kicker">Why GreatApps</div>
-    <h2>Built to respect you</h2>
-    <div class="feat">
-      <div class="fcard glass"><div class="fi">🔒</div><h4>Private by design</h4><p>No tracking, no analytics, no servers. Your data never leaves your devices.</p></div>
-      <div class="fcard glass"><div class="fi">🎁</div><h4>Genuinely free</h4><p>No trials, no subscriptions, no upsells. Download it and it is yours.</p></div>
-      <div class="fcard glass"><div class="fi">🪪</div><h4>No account</h4><p>Nothing to sign up for. Open the app and start using it right away.</p></div>
-    </div>
-  </div>
-</section>
+  <section class="sec closing">
+    <div class="wrap"><div class="closing-card glass reveal"><span class="eyebrow">Available now</span><h2>Make your devices more useful.</h2><p>Start with a calmer medication routine or build the control deck your desk has been missing.</p><div class="cta"><a class="btn btn-primary" href="pills/">Discover Pillsapp</a><a class="btn btn-glass" href="docksy.html">Discover Docksy</a></div></div></div>
+  </section>
+</main>
 
 <footer>
   <div class="wrap">
     <a class="brand" href="index.html"><span class="mk">◆</span> Great<b>Apps</b></a>
     <div class="spacer"></div>
-    <nav class="fnav">
-      <a href="#apps">Apps</a>
-      <a href="docksy.html">Docksy</a>
-      <a href="pills/">Pillsapp</a>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
-    <div class="fine">© 2026 GreatApps · Made with care · <a href="mailto:sikhvotes.org@gmail.com" style="color:inherit">sikhvotes.org@gmail.com</a></div>
+    <nav class="fnav"><a href="#apps">Apps</a><a href="pills/">Pillsapp</a><a href="docksy.html">Docksy</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+    <div class="fine">© 2026 GreatApps · Independently made with care · <a href="mailto:sikhvotes.org@gmail.com" style="color:inherit">sikhvotes.org@gmail.com</a></div>
   </div>
 </footer>
-
 </body>
 </html>
